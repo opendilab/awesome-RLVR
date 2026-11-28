@@ -431,9 +431,10 @@ format:
   - Data Domain: MATH, AIME, GSM8K
 
 - [Scaling the Scaling Logic: Agentic Meta-Synthesis of Logic Reasoning](https://openreview.net/forum?id=5fMeQEzret)
-  - Bowen LIU, Zhi Wu, RunquanXie, Zhanhui Kang, Jia Li
+  - Bowen Liu, Zhi Wu, Runquan Xie, Zhanhui Kang, Jia Li
   - Key: verifiable reward, reinforcement learning, rlvr, reasoning
   - Data Domain: Protocol, SSLogic-evolved
+  - Code: [AdAstraAbyssoque/Scaling-the-Scaling-Logic](https://github.com/AdAstraAbyssoque/Scaling-the-Scaling-Logic)
 
 - [Single-Rollout Hidden-State Dynamics for Training-Free RLVR Data Selection](https://openreview.net/forum?id=pvq2AhjOy1)
   - Jianghao Wu, Daniel F Schmidt, Weiqiang Wang, Jin Ye, Jianfei Cai, et al.
