@@ -1346,6 +1346,11 @@ format:
   - Key: Retrieval-Augmented Generation (RAG), Reinforcement Learning, Internal vs External Knowledge, Dynamic Switching
   - Data Domain: Multi-hop QA benchmarks, Retrieval tasks
 
+- [Interleaved Reasoning for Large Language Models via Reinforcement Learning](https://arxiv.org/abs/2505.19640)
+  - Roy Xie, David Qiu, Deepak Gopinath, Dong Lin, Yanchao Sun, Chong Wang, Saloni Potdar, Bhuwan Dhingra
+  - Key: Interleaved Reasoning, Intermediate-Answer Rewards, PPO, GRPO, REINFORCE++, Test-Time Efficiency
+  - Data Domain: Multi-step reasoning benchmarks, MATH, GPQA, MMLU
+
 </details>
 
 ### 2024 & Earlier
