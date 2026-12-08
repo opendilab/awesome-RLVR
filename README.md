@@ -529,6 +529,11 @@ format:
   - Key: reinforcement learning, rlvr, language model, reasoning, forgetting, experience replay
   - Data Domain: Polaris-53K, MBPP, Knights and Knaves
 
+- [Good Experience Maximization](https://openreview.net/forum?id=EV9wwDLFGj)
+  - Anthony GX-Chen, Stephanie Milani, Jatin Prakash, Sumit Chopra, Rob Fergus, et al.
+  - Key: reinforcement learning, rlvr, language model, experience replay, sparse reward, policy improvement
+  - Venue: ICML 2026 DEMO Workshop
+
 </details>
 
 ### 2025
