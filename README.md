@@ -85,6 +85,7 @@ Pull requests are welcome 🎉 — see [Contributing](#contributing) for guideli
   - [Papers](#papers)
     - [2026](#2026)
       - [ICML 2026](#icml-2026)
+      - [Other 2026 Papers](#other-2026-papers)
       - [ICLR 2026](#iclr-2026)
     - [2025](#2025)
       - [NeurIPS 2025](#neurips-2025)
@@ -515,6 +516,18 @@ format:
   - Zongqi Wang, Rui Wang, Yuchuan Wu, Yiyao Yu, Pinyi Zhang, et al.
   - Key: verifiable reward, reinforcement learning, rlvr, reward model, reward modeling
   - Data Domain: MT-Bench, AlpacaEval, RewardBench
+
+</details>
+
+#### Other 2026 Papers
+
+<details open>
+  <summary>Click to expand / collapse</summary>
+
+- [Endogenous Forgetting in RL Post-Training](https://arxiv.org/abs/2611.35529)
+  - Jingyan Shen, Stephanie Milani, Akshay Krishnamurthy, Jordan T. Ash
+  - Key: reinforcement learning, rlvr, language model, reasoning, forgetting, experience replay
+  - Data Domain: Polaris-53K, MBPP, Knights and Knaves
 
 </details>
 
