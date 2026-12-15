@@ -221,6 +221,7 @@ format:
 | [**rllm**](https://github.com/agentica-project/rllm) |  [![Stars](https://img.shields.io/github/stars/agentica-project/rllm?style=flat-square&logo=github)](https://github.com/agentica-project/rllm/stargazers) | an open-source framework for post-training language agents via reinforcement learning |
 | [**Nemo-Aligner**](https://github.com/NVIDIA/NeMo-Aligner) |  [![Stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Aligner?style=flat-square&logo=github)](https://github.com/NVIDIA/NeMo-Aligner/stargazers) | Scalable toolkit for efficient model alignment |
 | [**Trinity-RFT**](https://github.com/modelscope/Trinity-RFT) |  [![Stars](https://img.shields.io/github/stars/modelscope/Trinity-RFT?style=flat-square&logo=github)](https://github.com/modelscope/Trinity-RFT/stargazers) | A unified RFT framework with plug-and-play modules (for algorithms, data pipelines, and synchronization) |
+| [**VeRL-Omni**](https://github.com/verl-project/verl-omni) | [![Stars](https://img.shields.io/github/stars/verl-project/verl-omni?style=flat-square&logo=github)](https://github.com/verl-project/verl-omni/stargazers) | A general RL post-training framework built on `verl` and `vLLM-Omni` for diffusion and omni-modality models (FlowGRPO, DiffusionNFT, DanceGRPO, GSPO, DPO, with verifiable rewards such as OCR, ASR/CER, and AVQA) |
 
 
 </details>
