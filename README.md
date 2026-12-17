@@ -231,6 +231,17 @@ format:
 
 ### 2026
 
+#### NeurIPS 2026
+
+<details open>
+  <summary>Click to expand / collapse</summary>
+
+- [Learning CLI Agents with Structured Action Credit under Selective Observation](https://arxiv.org/abs/2605.08013)
+  - Haoyang Su, Ying Wen
+  - Key: verifiable reward, CLI agent, agentic RL, credit assignment, AST action credit, ShellOps ([Code](https://github.com/Hoyant-Su/Agentic-RL-A3))
+
+</details>
+
 #### ICML 2026
 
 <details open>
