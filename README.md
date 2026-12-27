@@ -1378,6 +1378,11 @@ format:
   - Key: PPO-based RLHF, instruction-following alignment  
   - Data Domain: broad instruction-following tasks (InstructGPT)  
 
+- [Mastering Complex Control in MOBA Games with Deep Reinforcement Learning](https://arxiv.org/abs/1912.09729) (AAAI 2020)  
+  - Tencent AI Lab (Deheng Ye *et al.*)  
+  - Key: Dual-Clip PPO, lower clipping bound for negative advantages (widely adopted as default in veRL, OpenRLHF, and NeMo RL)  
+  - Data Domain: MOBA games / general off-policy PPO stabilization  
+
 </details>
 
 ## Other Awesome Lists
