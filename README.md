@@ -86,6 +86,7 @@ Pull requests are welcome 🎉 — see [Contributing](#contributing) for guideli
     - [2026](#2026)
       - [ICML 2026](#icml-2026)
       - [ICLR 2026](#iclr-2026)
+      - [Other 2026 Papers](#other-2026-papers)
     - [2025](#2025)
       - [NeurIPS 2025](#neurips-2025)
       - [ICML 2025](#icml-2025)
@@ -515,6 +516,19 @@ format:
   - Zongqi Wang, Rui Wang, Yuchuan Wu, Yiyao Yu, Pinyi Zhang, et al.
   - Key: verifiable reward, reinforcement learning, rlvr, reward model, reward modeling
   - Data Domain: MT-Bench, AlpacaEval, RewardBench
+
+</details>
+
+#### Other 2026 Papers
+
+<details open>
+  <summary>Click to expand / collapse</summary>
+
+- [Tail-Likelihood Reinforcement Learning](https://arxiv.org/abs/2609.02987)
+  - Shrinivas Ramasubramanian, Daman Arora, Fahim Tajwar, Guanning Zeng, Qingyang Wu, Zhongzhu Zhou, Chenfeng Xu, Haiwen Feng, Yuda Song, Aarti Singh, Ruslan Salakhutdinov, J. Andrew Bagnell, Jeff Schneider, Andrea Zanette
+  - Key: policy gradient, verifiable and continuous rewards, tail-probability objective, harmonic mixture of Best-of-k gradients, pass@k, drop-in GRPO/RLOO advantage, critic-free, reduces to MaxRL on binary rewards
+  - Data Domain: ImageNet object localization, text maze navigation, ScreenSpot-Pro GUI grounding (Qwen2.5-VL-3B/7B), PIE C++ code optimization timed in gem5 (Qwen3-1.7B)
+  - Code: [Zanette-Labs/TailRL](https://github.com/Zanette-Labs/TailRL)
 
 </details>
 
